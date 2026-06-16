@@ -1,6 +1,6 @@
 # Digital Video Production
 
-A Claude skill that turns code into polished short demo videos — HTML/CSS visuals → Playwright capture → Remotion edit → ffmpeg deliverables (MP4 / WebM / GIF + poster).
+A Claude skill that enables digital video production e.g., polished short demo videos. HTML/CSS visuals → Playwright capture → Remotion edit → ffmpeg deliverables (MP4 / WebM / GIF + poster).
 
 https://github.com/user-attachments/assets/c99c5088-2aee-48bf-bcec-c8f98caaf24c
 
