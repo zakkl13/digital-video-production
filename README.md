@@ -2,9 +2,11 @@
 
 A Claude skill that turns code into polished short demo videos — HTML/CSS visuals → Playwright capture → Remotion edit → ffmpeg deliverables (MP4 / WebM / GIF + poster).
 
-[![Watch the trailer — click to play](media/poster.png)](media/trailer.mp4)
+https://github.com/user-attachments/assets/c99c5088-2aee-48bf-bcec-c8f98caaf24c
 
-> **The trailer above was produced by this skill.** It made itself. ▶ [Click the poster to play](media/trailer.mp4) (or the [WebM](media/trailer.webm)).
+> **The trailer above was produced by this skill.** It made itself.
+
+<sub>▶ Not playing? [MP4](media/trailer.mp4) · [WebM](media/trailer.webm) · [poster](media/poster.png)</sub>
 
 ## Install
 
